@@ -1,0 +1,514 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy Policy | Offline LLM Assistant</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Offline LLM Assistant, a local-first AI assistant app."
+    >
+    <link rel="icon" type="image/png" href="play-store/assets/store-icon.png">
+    <style>
+:root {
+  color-scheme: light;
+  --background: #f4f8f6;
+  --surface: #ffffff;
+  --ink: #1f2522;
+  --muted: #5f6862;
+  --line: #d8ded6;
+  --accent: #18794e;
+  --accent-dark: #105c3a;
+  --accent-soft: #e4f3eb;
+  --shadow: 0 24px 70px rgba(31, 37, 34, 0.1);
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top right, rgba(24, 121, 78, 0.12), transparent 34rem),
+    linear-gradient(180deg, #f8fbfa 0%, var(--background) 46%, #eef5f1 100%);
+  color: var(--ink);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  line-height: 1.65;
+}
+
+a {
+  color: var(--accent-dark);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+a:focus-visible {
+  outline: 3px solid rgba(24, 121, 78, 0.35);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 10;
+  transform: translateY(-180%);
+  background: var(--ink);
+  color: var(--surface);
+  padding: 0.55rem 0.85rem;
+  border-radius: var(--radius);
+  transition: transform 160ms ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.site-header {
+  min-height: 66svh;
+  padding: 1.25rem clamp(1rem, 4vw, 4rem) 4rem;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.75rem 0;
+}
+
+.brand,
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.brand-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 7px;
+}
+
+.nav-link {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid rgba(24, 121, 78, 0.28);
+  border-radius: var(--radius);
+  transition:
+    background 160ms ease,
+    border-color 160ms ease;
+}
+
+.nav-link:hover {
+  background: var(--accent-soft);
+  border-color: rgba(24, 121, 78, 0.48);
+}
+
+.hero {
+  max-width: 1180px;
+  margin: 5rem auto 0;
+}
+
+.eyebrow {
+  margin: 0 0 0.9rem;
+  color: var(--accent-dark);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  line-height: 1.08;
+  letter-spacing: 0;
+}
+
+h1 {
+  max-width: 880px;
+  margin: 0;
+  font-size: 5.1rem;
+}
+
+.hero-copy {
+  max-width: 690px;
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  font-size: 1.2rem;
+}
+
+.hero-visual {
+  max-width: 44rem;
+  margin: 2rem 0 0;
+}
+
+.hero-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(24, 121, 78, 0.24);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.policy-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 16rem));
+  gap: 1px;
+  max-width: 46rem;
+  margin: 2rem 0 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--line);
+  box-shadow: var(--shadow);
+}
+
+.policy-meta div {
+  padding: 1rem;
+  background: rgba(255, 255, 255, 0.82);
+}
+
+.policy-meta dt {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+.policy-meta dd {
+  margin: 0.35rem 0 0;
+  font-weight: 750;
+}
+
+.policy-layout {
+  display: grid;
+  grid-template-columns: minmax(13rem, 18rem) minmax(0, 760px);
+  gap: clamp(1.5rem, 5vw, 5rem);
+  align-items: start;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 4rem) 5rem;
+}
+
+.summary {
+  position: sticky;
+  top: 1.25rem;
+  padding: 1.25rem 0;
+  border-top: 2px solid var(--accent);
+}
+
+.summary h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+
+.summary ul,
+.policy-document ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.summary li,
+.policy-document li {
+  margin: 0.55rem 0;
+}
+
+.summary li {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.policy-document {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.policy-document section {
+  padding: clamp(1.35rem, 3vw, 2.35rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.policy-document section:last-child {
+  border-bottom: 0;
+}
+
+.policy-document h2 {
+  margin: 0 0 1rem;
+  font-size: 1.9rem;
+}
+
+.policy-document p {
+  margin: 0 0 1rem;
+  color: var(--muted);
+}
+
+.policy-document p:last-child,
+.policy-document ul:last-child {
+  margin-bottom: 0;
+}
+
+address {
+  color: var(--muted);
+  font-style: normal;
+}
+
+.site-footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 clamp(1rem, 4vw, 4rem) 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    min-height: auto;
+    padding-bottom: 2.5rem;
+  }
+
+  .topbar {
+    align-items: flex-start;
+  }
+
+  .brand {
+    align-items: flex-start;
+    max-width: 12rem;
+    line-height: 1.2;
+  }
+
+  .nav-link {
+    flex: 0 0 auto;
+  }
+
+  .hero {
+    margin-top: 3rem;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero-copy {
+    font-size: 1.08rem;
+  }
+
+  .policy-document h2 {
+    font-size: 1.6rem;
+  }
+
+  .policy-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-layout {
+    display: block;
+    padding-bottom: 3rem;
+  }
+
+  .summary {
+    position: static;
+    margin-bottom: 1.25rem;
+  }
+}
+
+@media (max-width: 460px) {
+  .topbar {
+    flex-direction: column;
+  }
+
+  .nav-link {
+    width: 100%;
+    justify-content: center;
+  }
+
+  h1 {
+    font-size: 2.45rem;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+    color: #000000;
+  }
+
+  a {
+    color: #000000;
+  }
+
+  .skip-link,
+  .nav-link,
+  .summary {
+    display: none;
+  }
+
+  .site-header,
+  .policy-layout,
+  .site-footer {
+    max-width: none;
+    padding: 0;
+  }
+
+  .site-header {
+    min-height: auto;
+  }
+
+  .hero {
+    margin: 0 0 1.5rem;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  .policy-layout {
+    display: block;
+  }
+
+  .policy-document {
+    border: 0;
+    box-shadow: none;
+  }
+
+  .policy-document section {
+    padding: 1rem 0;
+    break-inside: avoid;
+  }
+}
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#policy">Skip to privacy policy</a>
+
+    <header class="site-header" aria-label="Privacy policy header">
+      <nav class="topbar" aria-label="Policy navigation">
+        <a class="brand" href="#top" aria-label="Offline LLM Assistant privacy policy">
+          <img class="brand-icon" src="play-store/assets/store-icon.png" width="36" height="36" alt="">
+          <span>Offline LLM Assistant</span>
+        </a>
+        <a class="nav-link" href="mailto:support@offlinellm.ai">Contact support</a>
+      </nav>
+
+      <section id="top" class="hero" aria-labelledby="page-title">
+        <p class="eyebrow">Privacy Policy</p>
+        <h1 id="page-title">Local-first AI assistance, with privacy controls stated plainly.</h1>
+        <p class="hero-copy">
+          Offline LLM Assistant is designed to process prompts and attached context on the device.
+          The app does not send prompts to a remote AI service for inference.
+        </p>
+        <figure class="hero-visual">
+          <img
+            src="play-store/assets/feature-graphic.png"
+            alt="Offline LLM Assistant feature graphic showing local-only AI assistance."
+          >
+        </figure>
+        <dl class="policy-meta" aria-label="Policy metadata">
+          <div>
+            <dt>Effective date</dt>
+            <dd>April 28, 2026</dd>
+          </div>
+          <div>
+            <dt>Support</dt>
+            <dd><a href="mailto:support@offlinellm.ai">support@offlinellm.ai</a></dd>
+          </div>
+        </dl>
+      </section>
+    </header>
+
+    <main id="policy" class="policy-layout">
+      <aside class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">At a glance</h2>
+        <ul>
+          <li>No account is required.</li>
+          <li>No ads or advertising identifiers are used.</li>
+          <li>Prompts are not sent to a server for AI generation.</li>
+          <li>Reports are sent only when submitted by the user.</li>
+        </ul>
+      </aside>
+
+      <article class="policy-document" aria-label="Privacy Policy">
+        <section aria-labelledby="data-processed">
+          <h2 id="data-processed">Data Processed On Device</h2>
+          <ul>
+            <li>Questions, prompts, pasted text, imported context, and assistant responses are processed on the device.</li>
+            <li>Downloaded or imported GGUF model files are stored in the app's private storage.</li>
+            <li>Model files are excluded from Android cloud backup and device-transfer backup rules.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="data-sent">
+          <h2 id="data-sent">Data Sent Off Device</h2>
+          <p>The app uses internet access for:</p>
+          <ul>
+            <li>User-requested model downloads from Hugging Face.</li>
+            <li>User-submitted reports of offensive, unsafe, or incorrect assistant output.</li>
+          </ul>
+          <p>When a user submits an output report, the app sends:</p>
+          <ul>
+            <li>The assistant output being reported.</li>
+            <li>The optional report reason typed by the user.</li>
+            <li>The message id, mode, selected model id, app version, build type, and submission time.</li>
+          </ul>
+          <p>
+            The app does not send reports automatically. Reports are sent only after the user taps
+            the report action and submits the in-app report dialog.
+          </p>
+        </section>
+
+        <section aria-labelledby="data-not-collected">
+          <h2 id="data-not-collected">Data Not Collected</h2>
+          <ul>
+            <li>No account is required.</li>
+            <li>No location data is collected.</li>
+            <li>No contacts, photos, microphone, camera, or calendar data is collected.</li>
+            <li>No prompts are sent to a server for AI generation.</li>
+            <li>No ads or advertising identifiers are used.</li>
+          </ul>
+        </section>
+
+        <section aria-labelledby="deletion">
+          <h2 id="deletion">Deletion Requests</h2>
+          <p>
+            Users can request deletion of submitted reports by contacting support at
+            <a href="mailto:support@offlinellm.ai">support@offlinellm.ai</a>.
+          </p>
+        </section>
+
+        <section aria-labelledby="contact">
+          <h2 id="contact">Contact</h2>
+          <address>
+            Support:
+            <a href="mailto:support@offlinellm.ai">support@offlinellm.ai</a>
+          </address>
+        </section>
+      </article>
+    </main>
+
+    <footer class="site-footer">
+      <p>Offline LLM Assistant privacy policy. Effective April 28, 2026.</p>
+    </footer>
+  </body>
+</html>
